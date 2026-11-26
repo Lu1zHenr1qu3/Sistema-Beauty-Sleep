@@ -1,5 +1,9 @@
 # Beauty Sleep Treatment System
 
+<p align="center">
+  <img src="./capa.png" alt="Capa Beauty Sleep" width="100%">
+</p>
+
 > Sistema de gestão clínica para acompanhamento de tratamentos a laser (Fotona LightWalker) para ronco e apneia do sono.
 
 [![Next.js](https://img.shields.io/badge/Next.js-14.2.5-black)](https://nextjs.org/)
